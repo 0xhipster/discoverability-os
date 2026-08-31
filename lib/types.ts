@@ -21,6 +21,7 @@ export interface Penalty {
 }
 
 export interface AnalysisResult {
+  id?: string;
   url: string;
   title: string;
   overallScore: number; // 0-100

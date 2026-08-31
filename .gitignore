@@ -5,3 +5,4 @@ node_modules/
 .vercel
 npm-debug.log*
 .DS_Store
+*.tsbuildinfo
